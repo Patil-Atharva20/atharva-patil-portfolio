@@ -1,0 +1,1421 @@
+.atharva-patil-devops {
+  background-color: #ffffff;
+  width: 100%;
+  min-height: 4409px;
+  position: relative;
+  margin: 0;
+}
+
+.atharva-patil-devops .page-canvas {
+  width: 1280px;
+  min-width: 1280px;
+  min-height: 4409px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.atharva-patil-devops .rectangle {
+  top: 4339px;
+  left: 0;
+  width: 1280px;
+  position: absolute;
+  height: 70px;
+  background-color: #1a1a1a;
+  isolation: isolate;
+}
+
+.atharva-patil-devops .header::before,
+.atharva-patil-devops .credentials::before,
+.atharva-patil-devops .get-in-touch::before,
+.atharva-patil-devops .rectangle::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: min(0px, calc(50% - 50vw));
+  width: 100vw;
+  height: 100%;
+  background-color: inherit;
+}
+
+.atharva-patil-devops .header,
+.atharva-patil-devops .credentials,
+.atharva-patil-devops .get-in-touch {
+  isolation: isolate;
+}
+
+.atharva-patil-devops .get-in-touch {
+  position: absolute;
+  top: 3741px;
+  left: 0;
+  width: 1280px;
+  height: 598px;
+  display: flex;
+  flex-direction: column;
+  background-color: #080808;
+}
+
+.atharva-patil-devops .testimonial-heading {
+  display: inline-flex;
+  height: 40px;
+  width: 206px;
+  align-self: center;
+  position: relative;
+  margin-top: 81px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 34px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .testimoanial-subtext {
+  display: inline-flex;
+  height: 24px;
+  width: 570px;
+  align-self: center;
+  position: relative;
+  margin-top: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .div {
+  position: relative;
+  width: 570px;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .email {
+  display: inline-flex;
+  margin-left: 465px;
+  width: 350px;
+  height: 61px;
+  position: relative;
+  margin-top: 64px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.atharva-patil-devops .span-wrapper {
+  align-items: center;
+  font-size: 12px;
+  position: relative;
+  display: flex;
+  width: fit-content;
+  margin-top: -1px;
+  color: #ffffff;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.atharva-patil-devops .span {
+  color: #ffffff;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.atharva-patil-devops .div-wrapper {
+  display: flex;
+  width: 350px;
+  height: 40px;
+  align-items: center;
+  gap: 12px;
+  padding: 0px 12px;
+  position: relative;
+  background-color: #f7f7f7;
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: #d7d7d7;
+}
+
+.atharva-patil-devops .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  height: 36px;
+  color: #757575;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.atharva-patil-devops .text-wrapper-2 {
+  color: #757575;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.atharva-patil-devops .password {
+  display: inline-flex;
+  margin-left: 465px;
+  width: 350px;
+  height: 61px;
+  position: relative;
+  margin-top: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.atharva-patil-devops .password-placeholder {
+  display: flex;
+  width: 350px;
+  height: 40px;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0px 12px;
+  position: relative;
+  background-color: #f7f7f7;
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: #d7d7d7;
+}
+
+.atharva-patil-devops .linkedin-com-in {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  height: 36px;
+  margin-top: -1px;
+  color: #757575;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.atharva-patil-devops .call-to-action {
+  display: flex;
+  height: 50px;
+  width: 350px;
+  align-self: center;
+  position: relative;
+  margin-top: 35px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  background-color: #3e8e00;
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: #61b91b;
+  box-shadow: 0px 8px 30px #3f8e004c;
+}
+
+.atharva-patil-devops .text-wrapper-3 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.atharva-patil-devops .vector {
+  position: relative;
+  width: 5.89px;
+  height: 10px;
+}
+
+.atharva-patil-devops .projects {
+  position: absolute;
+  top: 2986px;
+  left: 85px;
+  width: 1110px;
+  height: 676px;
+}
+
+.atharva-patil-devops .work {
+  position: absolute;
+  top: 182px;
+  left: 95px;
+  width: 445px;
+  height: 494px;
+  display: flex;
+  flex-direction: column;
+}
+
+.atharva-patil-devops .golden-AMI-overview {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #e8f1e1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.atharva-patil-devops .text-wrapper-4 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 43px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #456e38;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .text-wrapper-5 {
+  margin-left: 30px;
+  width: 385px;
+  height: 36px;
+  margin-top: 16px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #1d3527;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.atharva-patil-devops .accent-rule {
+  margin-left: 30px;
+  width: 40px;
+  height: 2px;
+  margin-top: 24px;
+  background-color: #456e38;
+}
+
+.atharva-patil-devops .AWS-machine-images {
+  margin-left: 30px;
+  width: 385px;
+  height: 75px;
+  margin-top: 18px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #1d3527;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 25px;
+}
+
+.atharva-patil-devops .work-name-here {
+  width: 276px;
+  height: 28px;
+  position: relative;
+  margin-top: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-6 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #080808;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .intro-text {
+  width: 421px;
+  height: 96px;
+  position: relative;
+  margin-top: 20px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-7 {
+  position: relative;
+  width: 421px;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #545454;
+  font-size: 14px;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .text-wrapper-8 {
+  height: 20px;
+  margin-top: 14px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #2a650a;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 20px;
+}
+
+.atharva-patil-devops .work-2 {
+  position: absolute;
+  top: 182px;
+  left: 570px;
+  width: 445px;
+  height: 494px;
+  display: flex;
+  flex-direction: column;
+}
+
+.atharva-patil-devops .spring-petclinic {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #e4ebf6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.atharva-patil-devops .text-wrapper-9 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 43px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #405f91;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .text-wrapper-10 {
+  margin-left: 30px;
+  width: 385px;
+  height: 36px;
+  margin-top: 16px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #1d2e46;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.atharva-patil-devops .accent-rule-2 {
+  background-color: #405f91;
+  margin-left: 30px;
+  width: 40px;
+  height: 2px;
+  margin-top: 24px;
+}
+
+.atharva-patil-devops .docker-packaging {
+  margin-left: 30px;
+  width: 385px;
+  height: 75px;
+  margin-top: 18px;
+  color: #1d2e46;
+  font-size: 14px;
+  line-height: 25px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.atharva-patil-devops .work-name-here-2 {
+  width: 391px;
+  height: 28px;
+  position: relative;
+  margin-top: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .containerized-spring-wrapper {
+  width: 421px;
+  height: 72px;
+  position: relative;
+  margin-top: 20px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .hands-on-work-in-AWS-wrapper {
+  position: absolute;
+  top: 50px;
+  left: calc(50.00% - 285px);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-11 {
+  position: relative;
+  width: 570px;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #545454;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .projects-heading {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 68px);
+}
+
+.atharva-patil-devops .text-wrapper-12 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #080808;
+  font-size: 34px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .credentials {
+  position: absolute;
+  top: 2102px;
+  left: 0;
+  width: 1280px;
+  height: 804px;
+  background-color: #080808;
+}
+
+.atharva-patil-devops .testimoanial-subtext-2 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: absolute;
+  top: 130px;
+  left: calc(50.00% - 285px);
+}
+
+.atharva-patil-devops .credentials-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 216px);
+}
+
+.atharva-patil-devops .team-recognition {
+  position: absolute;
+  top: 512px;
+  left: 655px;
+  width: 445px;
+  height: 212px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  border: none;
+}
+
+.atharva-patil-devops .team-recognition::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    rgba(72, 72, 72, 1) 0%,
+    rgba(27, 27, 27, 0) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.atharva-patil-devops .text-wrapper-13 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 34px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #a6d878;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .your-name-here {
+  display: inline-flex;
+  margin-left: 30px;
+  width: 156px;
+  height: 21px;
+  position: relative;
+  margin-top: 14px;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-14 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Raleway-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .recognized-for-team {
+  margin-left: 30px;
+  width: 385px;
+  height: 72px;
+  margin-top: 15px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .AI-practitioner {
+  position: absolute;
+  top: 512px;
+  left: 180px;
+  width: 445px;
+  height: 212px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  border: none;
+}
+
+.atharva-patil-devops .AI-practitioner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    rgba(72, 72, 72, 1) 0%,
+    rgba(27, 27, 27, 0) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.atharva-patil-devops .client-name {
+  display: inline-flex;
+  margin-left: 30px;
+  width: 123px;
+  height: 21px;
+  position: relative;
+  margin-top: 14px;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-15 {
+  margin-left: 30px;
+  width: 385px;
+  height: 24px;
+  margin-top: 15px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .cloud-practitioner {
+  position: absolute;
+  top: 238px;
+  left: 655px;
+  width: 445px;
+  height: 212px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  border: none;
+}
+
+.atharva-patil-devops .cloud-practitioner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    rgba(72, 72, 72, 1) 0%,
+    rgba(27, 27, 27, 0) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.atharva-patil-devops .your-name-here-2 {
+  display: inline-flex;
+  margin-left: 30px;
+  width: 158px;
+  height: 21px;
+  margin-top: 14px;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+}
+
+.atharva-patil-devops .solutions-architect {
+  position: absolute;
+  top: 238px;
+  left: 180px;
+  width: 445px;
+  height: 212px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  border: none;
+}
+
+.atharva-patil-devops .solutions-architect::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    rgba(72, 72, 72, 1) 0%,
+    rgba(27, 27, 27, 0) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.atharva-patil-devops .client-name-2 {
+  display: inline-flex;
+  margin-left: 30px;
+  width: 164px;
+  height: 21px;
+  position: relative;
+  margin-top: 14px;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .experience-education {
+  position: absolute;
+  top: 780px;
+  left: 208px;
+  width: 897px;
+  height: 1242px;
+  display: flex;
+  flex-direction: column;
+}
+
+.atharva-patil-devops .experience-education-wrapper {
+  display: inline-flex;
+  margin-left: -33px;
+  height: 40px;
+  width: 393px;
+  align-self: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  justify-content: center;
+}
+
+.atharva-patil-devops .cloud-operations-wrapper {
+  margin-left: -33px;
+  height: 48px;
+  width: 570px;
+  align-self: center;
+  position: relative;
+  margin-top: 10px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .work-3 {
+  width: 892px;
+  height: 300px;
+  position: relative;
+  margin-top: 84px;
+}
+
+.atharva-patil-devops .intro-text-2 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: absolute;
+  top: 109px;
+  left: 0;
+}
+
+.atharva-patil-devops .work-name-here-3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  top: 71px;
+  left: 0;
+}
+
+.atharva-patil-devops .tag {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 0px 10px;
+  position: absolute;
+  top: 27px;
+  left: 0;
+  background-color: #fff6e8;
+  border-radius: 60px;
+}
+
+.atharva-patil-devops .text-wrapper-16 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffa217;
+  font-size: 12px;
+  letter-spacing: 0.12px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .devops-operations {
+  position: absolute;
+  top: 0;
+  left: 447px;
+  width: 445px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff3df;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.atharva-patil-devops .text-wrapper-17 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 43px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #895116;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .text-wrapper-18 {
+  margin-left: 30px;
+  width: 385px;
+  height: 36px;
+  margin-top: 16px;
+  color: #30241c;
+  font-size: 30px;
+  line-height: 36px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.atharva-patil-devops .accent-rule-3 {
+  background-color: #895116;
+  margin-left: 30px;
+  width: 40px;
+  height: 2px;
+  margin-top: 24px;
+}
+
+.atharva-patil-devops .bash-automation {
+  margin-left: 30px;
+  width: 385px;
+  height: 75px;
+  margin-top: 18px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #30241c;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 25px;
+}
+
+.atharva-patil-devops .work-4 {
+  height: 300px;
+  position: relative;
+  margin-top: 80px;
+}
+
+.atharva-patil-devops .managed-IAM-wrapper {
+  position: absolute;
+  top: 109px;
+  left: 476px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .work-name-here-4 {
+  position: absolute;
+  top: 71px;
+  left: 476px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .tag-2 {
+  left: 476px;
+  background-color: #d0e5ff;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 0px 10px;
+  position: absolute;
+  top: 27px;
+  border-radius: 60px;
+}
+
+.atharva-patil-devops .text-wrapper-19 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #000aff;
+  font-size: 12px;
+  letter-spacing: 0.12px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .cloud-infrastructure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 445px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ebefff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.atharva-patil-devops .text-wrapper-20 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 43px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #3a4b9e;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .text-wrapper-21 {
+  margin-left: 30px;
+  width: 385px;
+  height: 36px;
+  margin-top: 16px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #232747;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.atharva-patil-devops .accent-rule-4 {
+  background-color: #3a4b9e;
+  margin-left: 30px;
+  width: 40px;
+  height: 2px;
+  margin-top: 24px;
+}
+
+.atharva-patil-devops .AWS-infrastructure {
+  margin-left: 30px;
+  width: 385px;
+  height: 75px;
+  margin-top: 18px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #232747;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 25px;
+}
+
+.atharva-patil-devops .work-5 {
+  width: 892px;
+  height: 300px;
+  position: relative;
+  margin-top: 80px;
+}
+
+.atharva-patil-devops .tag-3 {
+  left: 0;
+  background-color: #e0fff7;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 0px 10px;
+  position: absolute;
+  top: 27px;
+  border-radius: 60px;
+}
+
+.atharva-patil-devops .text-wrapper-22 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #29b090;
+  font-size: 12px;
+  letter-spacing: 0.12px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.atharva-patil-devops .interests-overview {
+  position: absolute;
+  top: 0;
+  left: 447px;
+  width: 445px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #e5f4ee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.atharva-patil-devops .text-wrapper-23 {
+  margin-left: 30px;
+  width: 385px;
+  height: 18px;
+  margin-top: 43px;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  color: #206851;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .text-wrapper-24 {
+  margin-left: 30px;
+  width: 385px;
+  height: 36px;
+  margin-top: 16px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #17362e;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.atharva-patil-devops .accent-rule-5 {
+  background-color: #206851;
+  margin-left: 30px;
+  width: 40px;
+  height: 2px;
+  margin-top: 24px;
+}
+
+.atharva-patil-devops .AI-and-cloud {
+  margin-left: 30px;
+  width: 385px;
+  height: 75px;
+  margin-top: 18px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #17362e;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 25px;
+}
+
+.atharva-patil-devops .header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1280px;
+  height: 700px;
+  background-color: #080808;
+}
+
+.atharva-patil-devops .header-text {
+  display: flex;
+  flex-direction: column;
+  width: 538px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  position: absolute;
+  top: 201px;
+  left: 180px;
+}
+
+.atharva-patil-devops .div-2 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.atharva-patil-devops .heading {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.atharva-patil-devops .your-name-here-3 {
+  display: flex;
+  flex-direction: column;
+  width: 426px;
+  align-items: flex-start;
+  padding: 10px 0px;
+  flex: 0 0 auto;
+  position: relative;
+  gap: 10px;
+}
+
+.atharva-patil-devops .text-wrapper-25 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Raleway-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 44px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.atharva-patil-devops .devops-engineer-wrapper {
+  position: relative;
+  flex: 0 0 auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.atharva-patil-devops .devops-engineer {
+  position: relative;
+  width: 492px;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  letter-spacing: 0.14px;
+  line-height: 24px;
+}
+
+.atharva-patil-devops .call-to-action-2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 21px 64px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #3e8e00;
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: #61b91b;
+  box-shadow: 0px 8px 30px #3f8e0080;
+}
+
+.atharva-patil-devops .text-wrapper-26 {
+  align-items: flex-end;
+  font-family: "IBM Plex Mono-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 16px;
+  position: relative;
+  display: flex;
+  width: fit-content;
+  margin-top: -1px;
+  color: #ffffff;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.atharva-patil-devops .worked-with {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  position: absolute;
+  top: 557px;
+  left: 180px;
+}
+
+.atharva-patil-devops .text-wrapper-27 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.atharva-patil-devops .profile-portrait {
+  position: absolute;
+  top: 120px;
+  left: 750px;
+  width: 370px;
+  height: 420px;
+  background-image: url(./img/atharva-patil-portrait.jpg);
+  background-size: cover;
+  background-position: 50% 38%;
+  border: 1px solid #343434;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.atharva-patil-devops .core-skills {
+  position: absolute;
+  top: 595px;
+  left: 180px;
+  width: 920px;
+  gap: 15px;
+  height: 60px;
+  display: flex;
+}
+
+.atharva-patil-devops .div-wrapper-2 {
+  width: 172px;
+  background-color: #111111;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #343434;
+  height: 60px;
+  display: flex;
+}
+
+.atharva-patil-devops .text-wrapper-28 {
+  margin-top: 12px;
+  width: 168px;
+  height: 36px;
+  margin-left: 2px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #d6d6d6;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18px;
+}
+
+.atharva-patil-devops .top-menu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #1a1a1a;
+  z-index: 10;
+}
+
+.atharva-patil-devops .text-wrapper-29 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #9c9c9c;
+  font-size: 14px;
+  letter-spacing: 0.14px;
+  line-height: normal;
+}
+
+.atharva-patil-devops .home {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  position: absolute;
+  top: 4365px;
+  left: 546px;
+}
+
+.atharva-patil-devops .text-wrapper-30 {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "IBM Plex Mono-Regular", Helvetica;
+  font-weight: 400;
+  color: #bdbdbd;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0.14px;
+  line-height: normal;
+}
+
+.atharva-patil-devops .social-media-icons {
+  position: absolute;
+  top: 26px;
+  left: 992px;
+  width: 108px;
+  height: 17px;
+  display: flex;
+}
+
+.atharva-patil-devops .linked-in {
+  flex: 1;
+  width: 18px;
+}
+
+/* Original style.css content is injected above this block. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+#home,
+#experience,
+#credentials,
+#projects,
+#contact {
+  scroll-margin-top: 70px;
+}
+
+.atharva-patil-devops a:focus-visible {
+  outline: 2px solid #a6d878;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  .atharva-patil-devops *,
+  .atharva-patil-devops *::before,
+  .atharva-patil-devops *::after {
+    scroll-behavior: auto;
+  }
+}
+
+@media (min-width: 1300px) {
+  .atharva-patil-devops {
+    overflow-x: clip;
+  }
+}
